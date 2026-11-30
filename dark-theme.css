@@ -1,0 +1,553 @@
+:root {
+  color-scheme: light;
+  --canvas: #faf8fc;
+  --canvas-ink: #382547;
+  --canvas-muted: #766480;
+  color: var(--canvas-ink);
+  background: var(--canvas);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background: var(--canvas);
+  color: var(--canvas-ink);
+}
+
+.announcement,
+.button-dark {
+  color: #fffaff;
+  background: #765294;
+}
+
+.site-header,
+.department-nav,
+.cart-drawer,
+.checkout-modal,
+.hero-note,
+.hero-stamp,
+.account-panel,
+.account-history,
+.admin-metrics > div,
+.admin-order,
+.admin-product-row,
+.admin-product-form,
+.testimonial-card {
+  color: var(--ink);
+  background: #faf7fd;
+  border-color: var(--line);
+}
+
+.benefit-strip,
+.story-section,
+.shop-section,
+.department-section,
+.department-hero,
+.product-detail,
+.related-products,
+.tracking-page,
+.home-merchandising,
+.testimonial-section,
+.visit-us-section,
+.account-page,
+.admin-page,
+.admin-access {
+  color: var(--canvas-ink);
+  background: var(--canvas);
+}
+
+.gifting-banner,
+.visit-us-card {
+  color: #fffaff;
+  background: linear-gradient(135deg, #765294 0%, #9272a9 100%);
+}
+
+.offer-banner,
+.accent-card {
+  color: var(--ink);
+  background: #e7dcef;
+  border-color: var(--line);
+}
+
+footer {
+  color: var(--ink);
+  background: #e4d8ef;
+}
+
+.hero-stamp,
+.hero-note,
+.product-tag,
+.heart-button,
+.quick-add,
+.product-open-image > span,
+.button-light,
+.button-light-inline,
+.weight-option,
+.saved-for-later button,
+.account-add-address,
+.admin-refresh,
+.admin-product-actions button {
+  color: var(--ink);
+  background: #f2ebf8;
+  border-color: var(--line);
+}
+
+.header-search,
+.bag-button,
+.icon-button,
+.payment-options label,
+.delivery-check input,
+.checkout-form input,
+.checkout-form textarea,
+.checkout-form select,
+.promo-strip input,
+.account-panel input,
+.account-panel textarea,
+.admin-order-footer select,
+.admin-product-form select,
+.admin-form-grid input,
+.admin-form-grid textarea {
+  color: var(--ink);
+  background: #fffaff;
+  border-color: var(--line);
+}
+
+.header-search input::placeholder,
+.main-nav a,
+.department-nav a,
+.header-search,
+.hero-description,
+.hero-note small,
+.catalog-count,
+.category-chip,
+.sort-select,
+.product-meta,
+.story-copy > p:not(.eyebrow),
+.footer-main > p,
+.footer-bottom,
+.account-header-link,
+.account-heading > p:last-child,
+.account-panel label,
+.account-panel-heading p,
+.account-address-heading p,
+.account-privacy-note,
+.account-empty-address,
+.account-order ul,
+.account-order header small,
+.account-order-status span,
+.account-order ol li,
+.account-order ol small,
+.admin-heading p:not(.eyebrow),
+.admin-store-link,
+.admin-metrics span,
+.admin-order-main small,
+.admin-order-customer span,
+.admin-order-footer > span,
+.admin-order-footer label,
+.admin-product-toolbar p,
+.admin-product-copy span,
+.admin-product-copy small,
+.admin-form-grid label {
+  color: var(--muted);
+}
+
+.product-info h3,
+.product-price,
+.section-heading h2,
+.story-copy h2,
+.hero-copy h1,
+.product-detail-copy h1,
+.account-heading h1,
+.admin-heading h1,
+.admin-access h1 {
+  color: var(--canvas-ink);
+}
+
+.brand-type strong,
+.hero-note strong,
+.account-panel-heading h2,
+.account-address-heading h2,
+.account-history-heading h2,
+.admin-order ul {
+  color: var(--ink);
+}
+
+.hero-description,
+.catalog-count,
+.category-chip,
+.sort-select,
+.product-meta,
+.story-copy > p:not(.eyebrow),
+.department-hero > p:not(.eyebrow),
+.account-heading > p:last-child,
+.admin-heading p:not(.eyebrow),
+.admin-store-link,
+.product-price small,
+.hero-index,
+.product-back-link,
+.related-product small {
+  color: var(--canvas-muted);
+}
+
+.hero-note small,
+.main-nav a,
+.department-nav a,
+.header-search,
+.footer-main > p,
+.footer-bottom,
+.account-panel label,
+.account-panel-heading p,
+.account-address-heading p,
+.account-privacy-note,
+.account-empty-address,
+.account-order ul,
+.account-order header small,
+.account-order-status span,
+.account-order ol li,
+.account-order ol small,
+.admin-metrics span,
+.admin-order-main small,
+.admin-order-customer span,
+.admin-order-footer > span,
+.admin-order-footer label,
+.admin-product-toolbar p,
+.admin-product-copy span,
+.admin-product-copy small,
+.admin-form-grid label {
+  color: var(--muted);
+}
+
+.related-product,
+.product-thumbnail,
+.product-detail-image,
+.detail-spec-grid,
+.tracking-result,
+.account-address,
+.account-order,
+.admin-heading,
+.admin-order-footer {
+  border-color: var(--line);
+}
+
+.admin-demo-warning,
+.online-payment-note,
+.checkout-account-note {
+  color: #49345d;
+  background: #eee5f6;
+  border-color: #d3c1e1;
+}
+
+.admin-demo-warning,
+.online-payment-note.unavailable {
+  color: #ffd9d3;
+  background: #3a202b;
+  border-color: #70404b;
+}
+
+.detail-stock-status,
+.detail-veg-badge,
+.delivery-check-result,
+.account-status.success,
+.admin-message.success {
+  color: #5c4075;
+  background: #eee5f6;
+}
+
+.product-meta span:last-child,
+.product-info h3 a,
+.admin-product-actions button {
+  color: var(--ink);
+}
+
+.department-hero > p:not(.eyebrow),
+.story-copy > p:not(.eyebrow) {
+  color: var(--canvas-muted);
+}
+
+.gift-copy > p:not(.eyebrow) {
+  color: #e2d3ed;
+}
+
+.gift-copy .eyebrow,
+.gift-copy h2 em {
+  color: #eadcf6;
+}
+
+.button-light:hover,
+.button-light-inline:hover {
+  background: #e7dcef;
+}
+
+.announcement svg,
+.hero-sparkle,
+.proof-stars svg,
+.stars,
+.product-meta svg,
+.detail-rating svg,
+.gift-copy .eyebrow,
+.gift-copy h2 em {
+  color: var(--rose);
+}
+
+.hero-stamp {
+  border-color: var(--rose);
+}
+
+.note-icon {
+  color: var(--rose);
+  background: #30243b;
+}
+
+.proof-avatars span,
+.proof-avatars span:nth-child(2),
+.proof-avatars span:nth-child(3),
+.proof-avatars span:nth-child(4) {
+  color: #fffaff;
+  background: #62447d;
+}
+
+.detail-stock-status,
+.detail-veg-badge,
+.delivery-check-result,
+.account-status.success,
+.admin-message.success,
+.order-success > span {
+  color: #5c4075;
+  background: #eee5f6;
+  border-color: #d3c1e1;
+}
+
+.whatsapp-float,
+.whatsapp-float:hover {
+  color: #fffaff;
+  background: #765294;
+  box-shadow: 0 10px 24px #4d356325;
+}
+
+.hero-art::before {
+  width: min(96%, 420px);
+  aspect-ratio: 1;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 0;
+  border: 1px solid #76529445;
+  border-top-color: var(--rose);
+  border-bottom-color: #b996d4;
+  border-radius: 50%;
+  content: '';
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  animation: hero-orbit 28s linear infinite;
+}
+
+.hero-art::after {
+  width: 10px;
+  height: 10px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  margin: -5px;
+  border: 2px solid #fffaff;
+  border-radius: 50%;
+  background: var(--rose);
+  box-shadow: 0 0 0 5px #76529420;
+  content: '';
+  pointer-events: none;
+  animation: hero-dot-orbit 20s linear infinite;
+}
+
+.hero-photo {
+  z-index: 1;
+}
+
+.hero-note,
+.hero-stamp,
+.hero-sparkle {
+  z-index: 3;
+}
+
+@keyframes hero-orbit {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes hero-dot-orbit {
+  from { transform: rotate(0deg) translateX(clamp(60px, 15vw, 185px)) rotate(0deg); }
+  to { transform: rotate(360deg) translateX(clamp(60px, 15vw, 185px)) rotate(-360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-art::before,
+  .hero-art::after {
+    animation: none;
+  }
+}
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 680ms ease, transform 680ms cubic-bezier(.2, .7, .2, 1);
+}
+
+.scroll-reveal.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.product-card.scroll-reveal {
+  animation: none;
+}
+
+.product-card:nth-child(4n + 2),
+.department-card:nth-child(3n + 2),
+.testimonial-card:nth-child(3n + 2),
+.promo-feature:nth-child(2) {
+  transition-delay: 80ms;
+}
+
+.product-card:nth-child(4n + 3),
+.department-card:nth-child(3n + 3),
+.testimonial-card:nth-child(3n + 3),
+.promo-feature:nth-child(3) {
+  transition-delay: 150ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal,
+  .scroll-reveal.is-revealed {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+.department-card {
+  border: 1px solid #d3bee2;
+  box-shadow: inset 0 0 0 5px #faf7fd38;
+}
+
+.department-card-copy strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+}
+
+.product-card {
+  overflow: hidden;
+  border: 1px solid #ddcfe9;
+  background: #faf7fd;
+  transition: transform 280ms ease, box-shadow 280ms ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px #4d35631a;
+}
+
+.product-image {
+  aspect-ratio: 1 / 1.08;
+  border-radius: 50% 50% 2px 2px / 27% 27% 2px 2px;
+  background: #e5d8ef;
+}
+
+.product-open-image,
+.product-image > img {
+  border-radius: inherit;
+}
+
+.product-tag {
+  border: 1px solid #d3bee2;
+  background: #faf7fde8;
+  color: #563c6b;
+}
+
+.quick-add {
+  color: #fffaff;
+  background: #765294;
+}
+
+.product-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px 18px;
+}
+
+.product-card {
+  padding: 8px;
+  border: 1px solid #bd9fd4;
+  border-radius: 8px;
+  background: #f5effa;
+}
+
+.product-image {
+  aspect-ratio: 1 / 1;
+  border-radius: 6px;
+  background: #eee5f6;
+}
+
+.product-open-image,
+.product-image > img {
+  border-radius: 6px;
+}
+
+.product-info {
+  padding: 12px 5px 4px;
+}
+
+.product-tag {
+  top: 16px;
+  left: 16px;
+}
+
+.heart-button {
+  top: 14px;
+  right: 14px;
+}
+
+.quick-add {
+  right: 16px;
+  bottom: 16px;
+}
+
+.department-card {
+  border-radius: 8px;
+}
+
+@media (min-width: 1480px) {
+  .product-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1100px) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 10px;
+  }
+
+  .product-card {
+    padding: 6px;
+  }
+
+  .product-tag {
+    top: 12px;
+    left: 12px;
+  }
+
+  .heart-button {
+    top: 10px;
+    right: 10px;
+  }
+
+  .quick-add {
+    right: 12px;
+    bottom: 12px;
+  }
+}
