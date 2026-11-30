@@ -1,0 +1,22 @@
+{
+  "name": "sawariya-sweets",
+  "private": true,
+  "type": "module",
+  "workspaces": ["client"],
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c yellow,cyan \"npm run server\" \"npm run dev --workspace client -- --host 0.0.0.0 --force\"",
+    "server": "node server/index.js",
+    "build": "npm run build --workspace client",
+    "test": "node --test server/tests/*.test.js",
+    "start": "npm run server"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
